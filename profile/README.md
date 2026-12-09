@@ -40,7 +40,7 @@ comes over Wi-Fi or a USB cable.
 ### Help build it
 
 - [**Good first issues**](https://github.com/prostir-app/prostir/issues?q=is%3Aopen+label%3A%22good+first+issue%22): small, self-contained tasks with the files to look at.
-- [**Translate it**](https://github.com/prostir-app/prostir/blob/dev/0.2.0/README.md#translations): a language is one text file, checked by the tests.
+- [**Translate it**](https://github.com/prostir-app/prostir/blob/dev/0.2.0/TRANSLATING.md): a language is one text file, checked by the tests.
 - [**Report a bug**](https://github.com/prostir-app/prostir/issues/new/choose) or [ask a question](https://github.com/prostir-app/prostir/discussions).
 
 ### For developers
